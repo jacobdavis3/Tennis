@@ -1,5 +1,14 @@
 [
   {
+    "runAt": "2026-12-03T03:14:21.134Z",
+    "targetDate": "2026-12-10",
+    "facilityName": "",
+    "requestedTime": "09:00",
+    "duration": 60,
+    "trigger": "schedule",
+    "status": "disabled"
+  },
+  {
     "runAt": "2026-12-01T22:00:35.461Z",
     "targetDate": "2026-12-08",
     "facilityName": "",
